@@ -1,0 +1,46 @@
+Documento de análisis del sistema IMC
+Actores: Usuario
+Descripción: El sistema IMC (Índice de Masa Corporal) es un sistema que determina si
+una persona es saludable teniendo en cuenta su peso y su altura. El programa funcionará
+mediante una base de datos y lo desarrollare mediante el Framework de Django.
+Precondiciones:
+- Para calcular el IMC de una persona se necesita sus datos personales.
+- Para calcular el IMC de una persona su cedula debe estar registrada en la base de
+datos.
+- El número de cedula no puede sobrepasar los 10 dígitos.
+- El correo electrónico tiene que ser realmente un correo electrónico.
+Mock up del diseño del programa
+1. Cuadrado de Datos personales
+Requerimientos funcionales:
+Cedula:
+Nombres:
+Mail:
+Botones: Grabar Actualizar Eliminar
+
+2. Cuadrado de Calcular IMC
+Cedula:
+Peso:
+Estatura:
+Resultado:
+Botones: Grabar Actualizar Eliminar
+
+3. Catalogo de IMCs
+Nombre del IMC
+Descripcion
+Botones: Grabar Actualizar Eliminar
+
+- El sistema permite registrar a los usuarios.
+- El sistema debe permitir ingresar los datos personales (cedula, nombres, email).
+- El sistema debe permitir ingresar los datos de medición (peso, altura).
+- El sistema dará un resultado teniendo en cuenta los datos registrados y
+categorizado según el IMC correspondido.
+Requerimientos no funcionales:
+- Puede existir un registro de pesos de cada persona de acuerdo a su cedula, como
+un historial.
+- La interfaz debe ser intuitiva para el usuario.
+- El resultado del IMC debe ser instantáneo.
+- El aplicativo debe tener documentación.
+Restricciones:
+ No distingue entre grasa y músculo (puede sobreestimar en atletas).
+ No considera edad, sexo ni distribución de grasa.
+ No aplica igual a niños, embarazadas o personas mayores.
